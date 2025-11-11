@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  color: white;
+}
+
+body {
+  width: auto;
+  height: 100%;
+}
+
+.ui {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+
+}
+
+.gallery {
+  margin: 10px;
+  padding: 10px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  width: auto;
+  max-height: 80vw;
+  column-gap: 20px;
+ 
+  word-wrap: break-word;
+}
+
+.btnmain {
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  outline: none;
+  border: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 25vw;
+  border-radius: 10px;
+  gap: 10px;
+  margin: 5px;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+}
+
+.card h3 {
+  font-size: x-large;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  overflow: auto;
+}
+
+.Prev,
+.Next {
+  padding: 7px 15px;
+  background-color: greenyellow;
+  color: black;
+  font-size: larger;
+  border: none;
+  outline: none;
+border-radius: 10px;
+}
+
+.buttons h3 {
+  font-weight: 600;
+  font-size: x-large;
+}
+
+.btncls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  
+}
